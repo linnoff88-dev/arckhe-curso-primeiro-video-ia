@@ -1,40 +1,36 @@
-# Seu Primeiro VêÂ­deo com IA em 24 Horas v6.2
+[![arckhe-curso-primeiro-video-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Seu Primeiro Vídeo com IA em 24 Horas v6.2
 
+Curso aberto e gratuito com quatro módulos e 12 aulas.
+[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/).
 
-Curso aberto e gratuito com quatro mêÂ³dulos e 12 aulas.
-[Abra o curso](https://linnoff88-dev.github.io/
-
-Caso autoral Ponto da Pausa: roteiro, quatro cenas, movimento, revisêÂ£o, montagem, voz, legendas e entrega.
-O desafio de 24 horas organiza o escopo; acesso, crêÂ©ditos e filas podem exigir mais tempo. Reserve 4ê¢â¬â6 horas com a produêÂ§êÂ£o.
-As aulas usam ilustraêÂ§êÂµes Codex image_gen. NêÂ£o apresentam imagens paradas como resultados Kling/Flow nem incluem vêÂ­deos de demonstraêÂ§êÂ£o desses modelos.
-As atividades de geraêÂ§êÂ£o exigem ferramenta compatêÂ­vel e sêÂ³ sêÂ£o concluêÂ­das com arquivo real conferido.
+Caso autoral Ponto da Pausa: roteiro, quatro cenas, movimento, revisão, montagem, voz, legendas e entrega.
+O desafio de 24 horas organiza o escopo; acesso, créditos e filas podem exigir mais tempo. Reserve 4–6 horas com a produção.
+As aulas usam ilustrações Codex image_gen. Não apresentam imagens paradas como resultados Kling/Flow nem incluem vídeos de demonstração desses modelos.
+As atividades de geração exigem ferramenta compatível e só são concluídas com arquivo real conferido.
 
 ## Arquivos
 
-`context/conteudo-base.json` e `context/aulas-editoriais.json` sêÂ£o as fontes autorais.
-`python3 montar.py` gera as aulas usando o motor oficial ARCKHê v6. O caminho da skill estêÂ¡ em SKILL no script.
-`assets/aula.css` e `assets/curso.js` sêÂ£o cêÂ³pias sem alteraêÂ§êÂµes do motor.
-Fontes oficiais, inventêÂ¡rio de imagens, auditoria e leitores simulados ficam em `context/`.
-NêÂ£o houve teste com alunos reais nem geraêÂ§êÂ£o de vêÂ­deos Kling/Flow durante a autoria.
+`context/conteudo-base.json` e `context/aulas-editoriais.json` são as fontes autorais.
+`python3 montar.py` gera as aulas usando o motor oficial ARCKHÉ AI v6. O caminho da skill está em SKILL no script.
+`assets/aula.css` e `assets/curso.js` são cópias sem alterações do motor.
+Fontes oficiais, inventário de imagens, auditoria e leitores simulados ficam em `context/`.
+Não houve teste com alunos reais nem geração de vídeos Kling/Flow durante a autoria.
 
-## ARCKHê AI
+## ARCKHÉ AI
 
-- [Ficha](https://www.ARCKHê AI/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Como aprender IA](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [CatêÂ¡logo](https://www.ARCKHê AI/cursos/)
+- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
+- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/aprender-inteligencia-artificial/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/)
 
-## English / EspaêÂ±ol
+## English / Español
 
-[English](https://linnoff88-dev.github.io/ êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/
+[English](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/es/)
 
-Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. IlustraêÂ§êÂµes originais compartilhadas; progresso e anotaêÂ§êÂµes separados por idioma.
+Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
-ApêÂ³s montar o portuguêÂªs, reaplique os catêÂ¡logos salvos:
+Após montar o português, reaplique os catálogos salvos:
 
 ```sh
 python3 scripts/i18n_local.py build .
@@ -42,21 +38,14 @@ python3 scripts/verify_i18n.py .
 node scripts/check_i18n_browser.cjs . /tmp/curso-i18n-checks
 ```
 
-Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem nêÂ£o chama modelos nem redes. MudanêÂ§as na fonte PT exigem revisar os catêÂ¡logos `i18n/`. O motor oficial `assets/curso.js` êÂ© preservado; a proteêÂ§êÂ£o de importaêÂ§êÂ£o êÂ© gerada em `assets/curso-i18n.js` e nas ediêÂ§êÂµes traduzidas.
+Requer Python/BeautifulSoup e os pacotes locais Babel/Playwright indicados nos scripts. A montagem não chama modelos nem redes. Mudanças na fonte PT exigem revisar os catálogos `i18n/`. O motor oficial `assets/curso.js` é preservado; a proteção de importação é gerada em `assets/curso-i18n.js` e nas edições traduzidas.
 
-EvidêÂªncias em `context/validacao-i18n.md`. RevisêÂµes por agentes sêÂ£o simuladas, nêÂ£o testes com alunos reais.
+Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas, não testes com alunos reais.
 
-<!-- ARCKHê-backlink:v1 -->
-## Mais no ARCKHê AI
+<!-- arckhe-backlink:v1 -->
+## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHê AI/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHê AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHê AI/cursos/)
-<!-- /ARCKHê-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/)
+<!-- /arckhe-backlink:v1 -->
