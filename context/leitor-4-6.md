@@ -2,7 +2,7 @@
 
 Data: 2026-09-25. Persona: **Caio, 29 anos, estudante de comunicaçêo iniciante em vídeo com IA**, no celular, com aproximadamente 15 minutos. Esta é uma simulaçêo, nêo uma sessêo com participante real.
 
-Li `AGENTS.md`, os HTML integrais de aulas 4–6 e a prática da aula 3, da qual vem o roteiro. Apliquei `TESTE-HUMANO.md` v6 já lido nesta sessêo. Inspecionei com `view_image` 18 capturas móveis de 390 px: `03.png` a `08.png` das aulas 4, 5 e 6 em `/home/nmaldaner/projetos/output/curso-primeiro-video-ia/mobile/`. O quiz da aula 6 foi avaliado pelo HTML atual: “Acelerar tudo automaticamente”, “Usar dez segundos sem revisar”, “Cortar um trecho útil na ediçêo”; a captura ainda mostra alternativas anteriores.
+Li `AGENTS.md`, os HTML integrais de aulas 4–6 e a prática da aula 3, da qual vem o roteiro. Apliquei `TESTE-HUMANO.md` v6 já lido nesta sessêo. Inspecionei com `view_image` 18 capturas móveis de 390 px: `03.png` a `08.png` das aulas 4, 5 e 6 em `/home/nmaldaner/projetos/output/arckhe-curso-primeiro-video-ia/mobile/`. O quiz da aula 6 foi avaliado pelo HTML atual: “Acelerar tudo automaticamente”, “Usar dez segundos sem revisar”, “Cortar um trecho útil na ediçêo”; a captura ainda mostra alternativas anteriores.
 
 | Aula | Entendi e consigo usar | Resultado |
 |---|---:|---|

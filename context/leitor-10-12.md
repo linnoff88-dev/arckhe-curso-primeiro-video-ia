@@ -1,6 +1,6 @@
 # Leitura simulada — Primeiro Vídeo IA, aulas 10–12
 
-Persona: Helena, 55 anos, dona de cafeteria e iniciante. Revisêo de 25/09/2026 segundo TESTE-HUMANO.md da skill v6. Fontes: HTML atual de aulas/aula-10.html a aula-12.html e capturas reais de 390 px em output/curso-primeiro-video-ia/final-mobile/aula-N/. Simulaçêo por agente; nêo é teste com pessoa real. Nêo executei o CapCut, gravaçêo, exportaçêo ou publicaçêo. Nêo editei aulas.
+Persona: Helena, 55 anos, dona de cafeteria e iniciante. Revisêo de 25/09/2026 segundo TESTE-HUMANO.md da skill v6. Fontes: HTML atual de aulas/aula-10.html a aula-12.html e capturas reais de 390 px em output/arckhe-curso-primeiro-video-ia/final-mobile/aula-N/. Simulaçêo por agente; nêo é teste com pessoa real. Nêo executei o CapCut, gravaçêo, exportaçêo ou publicaçêo. Nêo editei aulas.
 
 ## Aula 10 — Monte uma primeira versêo no CapCut
 

@@ -1,6 +1,6 @@
 # Leitura simulada — Primeiro Vídeo IA, aulas 1–3
 
-Persona: Helena, 55 anos, dona de cafeteria, iniciante em vídeo e IA. Revisêo de 25/09/2026. Leitura simulada por agente, nêo teste com pessoa real. Método: TESTE-HUMANO.md da skill formato-curso-v6. HTML atual e telas reais de 390 px em output/curso-primeiro-video-ia/mobile/aula-N/. Nêo executei geraçêo, montagem nem botões; esta rodada avalia compreensêo e possibilidade de executar a prática. Nêo alterei aulas.
+Persona: Helena, 55 anos, dona de cafeteria, iniciante em vídeo e IA. Revisêo de 25/09/2026. Leitura simulada por agente, nêo teste com pessoa real. Método: TESTE-HUMANO.md da skill formato-curso-v6. HTML atual e telas reais de 390 px em output/arckhe-curso-primeiro-video-ia/mobile/aula-N/. Nêo executei geraçêo, montagem nem botões; esta rodada avalia compreensêo e possibilidade de executar a prática. Nêo alterei aulas.
 
 ## Aula 1 — Defina um vídeo possível para hoje
 
