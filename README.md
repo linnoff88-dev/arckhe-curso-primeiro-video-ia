@@ -20,9 +20,9 @@ Não houve teste com alunos reais nem geração de vídeos Kling/Flow durante a 
 
 ## ARCKHÉ AI
 
-- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/aprender-inteligencia-artificial/)
-- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/)
+- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
 
 ## English / Español
 
@@ -45,7 +45,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
 <!-- /arckhe-backlink:v1 -->
