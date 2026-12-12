@@ -1,6 +1,6 @@
 # Leitor simulado — aulas 7–9
 
-Data: 2026-09-25. Método: TESTE-HUMANO.md v6. Persona: Helena, dona de cafeteria de 55 anos, leiga em produção de vídeo, usa celular e fotos, dispõe inicialmente de 15 minutos. Simulação, sem participante real. Li AGENTS.md, as três aulas integrais e as práticas das aulas 3–6 para conferir dependências. Inspecionei capturas móveis de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` das aulas 7–9 em `/home/nmaldaner/projetos/output/curso-primeiro-video-ia/mobile/`.
+Data: 2026-09-25. Método: TESTE-HUMANO.md v6. Persona: Helena, dona de cafeteria de 55 anos, leiga em produção de vídeo, usa celular e fotos, dispõe inicialmente de 15 minutos. Simulação, sem participante real. Li AGENTS.md, as três aulas integrais e as práticas das aulas 3–6 para conferir dependências. Inspecionei capturas móveis de 390px `01`, `03`, `04`, `05`, `06`, `07`, `08` das aulas 7–9 em `/home/nmaldaner/projetos/output/arckhe-curso-primeiro-video-ia/mobile/`.
 
 As aulas 8–9 declaram 20–40 minutos de produção, além da fila, e permitem retomar. Avaliei sua execução como tarefa de produção que exige clipes reais, sem transformar planejamento em conclusão nem exigir artificialmente geração em dez minutos. Não entrei em contas, comprei créditos ou gerei clipes. Portanto esta revisão avalia suficiência pedagógica e visual; não comprova acesso atual de Helena nem comportamento dos serviços.
 
