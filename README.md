@@ -1,9 +1,9 @@
-[![arckhe-curso-primeiro-video-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+[![arckhe-curso-primeiro-video-ia — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
 
 # Seu Primeiro Vídeo com IA em 24 Horas v6.2
 
 Curso aberto e gratuito com quatro módulos e 12 aulas.
-[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/).
+[Abra o curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/).
 
 Caso autoral Ponto da Pausa: roteiro, quatro cenas, movimento, revisão, montagem, voz, legendas e entrega.
 O desafio de 24 horas organiza o escopo; acesso, créditos e filas podem exigir mais tempo. Reserve 4–6 horas com a produção.
@@ -20,13 +20,13 @@ Não houve teste com alunos reais nem geração de vídeos Kling/Flow durante a 
 
 ## ARCKHÉ AI
 
-- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
-- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
-- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
+- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
+- [Catálogo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
 
 ## English / Español
 
-[English](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/es/)
+[English](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/es/)
 
 Textos traduzidos com GPT-6 Luna por subagentes nativos da assinatura Codex, sem API externa. Ilustrações originais compartilhadas; progresso e anotações separados por idioma.
 
@@ -45,7 +45,7 @@ Evidências em `context/validacao-i18n.md`. Revisões por agentes são simuladas
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video-ia/guia/)
 <!-- /arckhe-backlink:v1 -->
